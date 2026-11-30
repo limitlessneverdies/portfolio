@@ -1,0 +1,43 @@
+# Bishowdeep Bhusal
+
+> Bishowdeep Bhusal, aka LIMITLESS, is a 16-year-old Class 11 science student at Kathmandu Model College (KMC) in Kathmandu, Nepal. He is Vice CEO, co-founder and head developer of OFFQWEN (offline payments), contributed to Lifeline (an offline emergency rescue system featured in TechPana), earned a Rs 9,000 bug bounty from Padhai Mantra, and builds AI, web, robotics, and offline-capable payment projects.
+
+- Website: https://bishowdeepbhusal.com.np
+- About: https://bishowdeepbhusal.com.np/about
+- Projects: https://bishowdeepbhusal.com.np/projects
+- Blog: https://bishowdeepbhusal.com.np/blog
+- FAQ: https://bishowdeepbhusal.com.np/faq
+- Who is Bishowdeep Bhusal?: https://bishowdeepbhusal.com.np/blog/who-is-bishowdeep-bhusal
+- GitHub: https://github.com/limitlessneverdies
+- LinkedIn: https://www.linkedin.com/in/bishowdeep-bhusal-371308445/
+
+## OFFQWEN
+
+Offline payments for Android. Signed one-time payment notes move over QR, Bluetooth, Wi-Fi Direct and NFC and settle when the signal returns. Test credit only, no real money. Co-built with Jitesh Prakash Chaudhary (Founder & CEO of OffQen). Live site: https://offqen.bishowdeepbhusal.com.np
+
+- Bishowdeep Bhusal: Vice CEO, co-founder, head developer of OFFQWEN
+- Jitesh Prakash Chaudhary: Founder & CEO of OffQen
+
+## Lifeline
+
+LoRa emergency rescue system (no internet or mobile network needed). Pocket Spark Node with one-button SOS, solar Base Station with up to 15 km range, Command Portal with live map. Built after the Rasuwa floods. Featured in TechPana, Nov 22, 2026. Bishowdeep Bhusal contributed to Lifeline; the builders named in TechPana are Sakshyam Bastakoti, Zenith Kandel and Sakshyam Upadhyay.
+
+- TechPana: https://techpana.com/2026/160119
+- Project site: https://zenithkandel.com.np/lifeline/
+
+## Other projects
+
+- Rakshak: safety project
+- Alembic: project
+- Focus Lock: focus tool
+- DeepAI bridge: self-hosted OpenAI-compatible bridge to DeepAI models
+- Tesla coil and Van de Graaff generator builds
+- Token Radar: token analytics dashboard (make.fun bounty entry)
+
+## Achievements
+
+- Rs 9,000 bug bounty from Padhai Mantra (payment-logic bug, reported privately, fixed)
+- Prime College hackathon win
+- 3.90 SEE GPA, scholarship holder
+- 5+ hackathons, KMC Robotics Club
+- Himalix Labs involvement
